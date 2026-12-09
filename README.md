@@ -17,7 +17,7 @@ from a live run on every push.
 
 ## Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | Platforms | Databricks, Snowflake, Microsoft Fabric, Azure Data Lake, AWS (S3, IAM), SQL Server, PostgreSQL / PostGIS |
 | Transformation | dbt, PySpark, Spark SQL, SSIS |
