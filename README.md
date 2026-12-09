@@ -5,16 +5,6 @@ orchestration, CI/CD and monitoring on Databricks, Azure, AWS and Snowflake. I s
 platform, build the pipelines, and debug them in production. I started in geomatics and
 OpenStreetMap data, so geospatial pipelines are still a speciality.
 
-## Featured
-
-**[worldbank-indicators-pipeline](https://github.com/armingheorghina/worldbank-indicators-pipeline)**
-is a config-driven, idempotent pipeline from the World Bank API to a tested star schema
-(Python, DuckDB, dbt). Every value can be traced to the API response it came from.
-A GitHub Actions workflow rebuilds the [interactive site](https://armingheorghina.github.io/worldbank-indicators-pipeline/)
-from a live run on every push.
-
-[![World Bank indicators site](https://raw.githubusercontent.com/armingheorghina/worldbank-indicators-pipeline/main/docs/site-overview.png)](https://armingheorghina.github.io/worldbank-indicators-pipeline/)
-
 ## Stack
 
 | Area | Tools |
